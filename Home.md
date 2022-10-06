@@ -4,13 +4,29 @@
 ### 유사성(Excel vs DB)
 - ![](https://miro.medium.com/max/1400/1*LQZkScL9-E5EDE3_EsIPXg.png)
 
+### RDBMS vs NoSQL 
+- ![](https://velog.velcdn.com/images/thehill_hannam/post/3fb12329-d446-4cad-ae1d-6828eef7658f/image.png)
+- <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLJP0r%2FbtrpP4cri5H%2FEObXVGvua1k5WoqSL8o5M0%2Fimg.png" width=100%>
 ## SQL
 - Structured Query Language, 구조화 질의어
 - 관계형 데이터베이스 관리 시스템(RDBMS) 데이터를 관리 위해 특수 목적 프로그래밍 언어
+- play ground : [ANSI SQL](https://www.w3schools.com/sql/sql_intro.asp), [MySQL](https://www.w3schools.com/mysql/default.asp)
 
 ### 명령어 종류
 - [데이터 정의 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%95%EC%9D%98_%EC%96%B8%EC%96%B4) (DDL : Data Definition Language) : 
-- [데이터 조작 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A1%B0%EC%9E%91_%EC%96%B8%EC%96%B4) (DML : Data Manipulation Language)
+- **[데이터 조작 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A1%B0%EC%9E%91_%EC%96%B8%EC%96%B4) (DML : Data Manipulation Language)**  
+```
+SELECT column_name(s)
+FROM table_name
+WHERE condition
+GROUP BY column_name(s)
+HAVING condition
+ORDER BY column_name(s);
+```
 - [데이터 제어 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%9C%EC%96%B4_%EC%96%B8%EC%96%B4) (DCL : Data Control Language)
 
+### [SQL Data Types](https://www.w3schools.com/sql/sql_datatypes.asp) : MySQL 기준
+- String Data Types : VARCHAR(size), ...
+- Numeric Data Types : INTEGER(size), DECIMAL(size, d), ...
+- Date and Time Data Types : TIMESTAMP(fsp), ...
 

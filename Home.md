@@ -13,6 +13,7 @@
 - play ground : [ANSI SQL](https://www.w3schools.com/sql/sql_intro.asp), [MySQL](https://www.w3schools.com/mysql/default.asp)
 
 ### 명령어 종류
+- ![종류](https://www.w3schools.in/wp-content/uploads/2014/08/SQL-Commands-1-700x470.png?ezimgfmt=ng%3Awebp%2Fngcb17%2Frs%3Adevice%2Frscb17-1)
 - [데이터 정의 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%95%EC%9D%98_%EC%96%B8%EC%96%B4) (DDL : Data Definition Language) : 
 - **[데이터 조작 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A1%B0%EC%9E%91_%EC%96%B8%EC%96%B4) (DML : Data Manipulation Language)**  
 ```
@@ -24,6 +25,7 @@ HAVING condition
 ORDER BY column_name(s);
 ```
 - [데이터 제어 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%9C%EC%96%B4_%EC%96%B8%EC%96%B4) (DCL : Data Control Language)
+- MySQL Doc API : https://dev.mysql.com/doc/refman/8.0/en/glossary.html
 
 ### [SQL Data Types](https://www.w3schools.com/sql/sql_datatypes.asp) : MySQL 기준
 - String Data Types : VARCHAR(size), ...

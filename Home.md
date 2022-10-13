@@ -1,3 +1,7 @@
+## 정의
+- 데이터 묶음들
+- 공유 사용 목적으로 체계화해 통합, 관리 가능
+
 ## 데이터 저장 방식 성장
 - Variable(변수) → List or Dictionary(묶음) → Small Text File(파일) → Excel(계산 파일) → DB(큰 용량 파일) → Distributed system(나누어 파일 관리)
 

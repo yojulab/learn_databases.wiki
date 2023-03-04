@@ -6,7 +6,7 @@
 - Variable(변수) → List or Dictionary(묶음) → Small Text File(파일) → Excel(계산 파일) → DB(큰 용량 파일) → Distributed system(나누어 파일 관리)
 
 ### 유사성(Excel vs DB)
-- ![](https://miro.medium.com/max/1400/1*LQZkScL9-E5EDE3_EsIPXg.png)
+![](https://miro.medium.com/max/1400/1*LQZkScL9-E5EDE3_EsIPXg.png)
 
 ### RDBMS vs NoSQL 
 - ![](https://velog.velcdn.com/images/thehill_hannam/post/3fb12329-d446-4cad-ae1d-6828eef7658f/image.png)
@@ -17,7 +17,7 @@
 - play ground : [ANSI SQL](https://www.w3schools.com/sql/sql_intro.asp), [MySQL](https://www.w3schools.com/mysql/default.asp)
 
 ### 명령어 종류
-- ![종류](https://www.w3schools.in/wp-content/uploads/2014/08/SQL-Commands-1-700x470.png?ezimgfmt=ng%3Awebp%2Fngcb17%2Frs%3Adevice%2Frscb17-1)
+![종류](https://www.w3schools.in/wp-content/uploads/2014/08/SQL-Commands-1-700x470.png?ezimgfmt=ng%3Awebp%2Fngcb17%2Frs%3Adevice%2Frscb17-1)
 - [데이터 정의 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A0%95%EC%9D%98_%EC%96%B8%EC%96%B4) (DDL : Data Definition Language) : 
 - **[데이터 조작 언어](https://ko.wikipedia.org/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A1%B0%EC%9E%91_%EC%96%B8%EC%96%B4) (DML : Data Manipulation Language)**  
 ```

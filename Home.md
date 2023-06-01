@@ -9,5 +9,5 @@
 ![](https://miro.medium.com/max/1400/1*LQZkScL9-E5EDE3_EsIPXg.png)
 
 ### RDBMS vs NoSQL 
-- ![](https://velog.velcdn.com/images/thehill_hannam/post/3fb12329-d446-4cad-ae1d-6828eef7658f/image.png)
-- <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLJP0r%2FbtrpP4cri5H%2FEObXVGvua1k5WoqSL8o5M0%2Fimg.png" width=100%>
+![](https://velog.velcdn.com/images/thehill_hannam/post/3fb12329-d446-4cad-ae1d-6828eef7658f/image.png)
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLJP0r%2FbtrpP4cri5H%2FEObXVGvua1k5WoqSL8o5M0%2Fimg.png" width=100%>

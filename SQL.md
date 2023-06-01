@@ -9,3 +9,6 @@
 ## SQL 확장
 - 사용자 정의 데이터 타입
 - 재귀 질의
+- <img src=https://www.dofactory.com/img/sql/sql-joins.png width=100% >
+- <img src=https://cdn.programiz.com/cdn/farfuture/lvwAiEDws02DApSrWdbbTPMaDCET7pOpY_5KlgtezhU/mtime:1652265675/sites/tutorial2program/files/join-in-sql.png width=100% >
+- <img src=https://www.ultimasolution.pl/wp-content/uploads/2016/09/7-sql-join1.jpg width=100% >
